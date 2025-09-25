@@ -1,0 +1,10 @@
+[package]
+name = "advancedtraits"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "overloadlib"
+path = "src/bin/gentypeoverload/overloadlib.rs"
+
+[dependencies]
